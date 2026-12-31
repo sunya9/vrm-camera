@@ -18,17 +18,17 @@ importers:
         specifier: ^0.10.34
         version: 0.10.34
       '@pixiv/three-vrm':
-        specifier: ^3.5.5
-        version: 3.5.5(three@0.187.0)
+        specifier: ^3.7.0
+        version: 3.7.0(three@0.188.0)
       '@react-three/drei':
         specifier: ^10.7.9
-        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0))(@types/react@19.3.0)(@types/three@0.187.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0)
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0))(@types/react@19.3.0)(@types/three@0.188.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0)
       '@react-three/fiber':
         specifier: ^9.8.2
-        version: 9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0)
+        version: 9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0)
       '@react-three/postprocessing':
         specifier: ^3.2.2
-        version: 3.2.2(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0))(@types/three@0.187.0)(postprocessing@6.38.3(three@0.187.0))(react@19.3.0)(three@0.187.0)
+        version: 3.2.2(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0))(@types/three@0.188.0)(postprocessing@6.38.3(three@0.188.0))(react@19.3.0)(three@0.188.0)
       '@tailwindcss/vite':
         specifier: ^4.2.4
         version: 4.2.4(vite@8.3.3(@types/node@25.5.2)(jiti@2.6.1)(yaml@2.8.3))
@@ -63,11 +63,11 @@ importers:
         specifier: ^4.2.4
         version: 4.2.4
       three:
-        specifier: ^0.187.0
-        version: 0.187.0
+        specifier: ^0.188.0
+        version: 0.188.0
       three-stdlib:
         specifier: ^2.36.1
-        version: 2.36.1(three@0.187.0)
+        version: 2.36.1(three@0.188.0)
       tw-animate-css:
         specifier: ^1.4.0
         version: 1.4.0
@@ -88,8 +88,8 @@ importers:
         specifier: ^19.3.0
         version: 19.3.0(@types/react@19.3.0)
       '@types/three':
-        specifier: ^0.187.0
-        version: 0.187.0
+        specifier: ^0.188.0
+        version: 0.188.0
       '@vitejs/plugin-react':
         specifier: ^6.0.0
         version: 6.0.1(vite@8.3.3(@types/node@25.5.2)(jiti@2.6.1)(yaml@2.8.3))
@@ -296,8 +296,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@dimforge/rapier3d-compat@0.12.0':
-    resolution: {integrity: sha512-uekIGetywIgopfD97oDL5PfeezkFpNhwlzlaEYNOA0N6ghdsOvh/HYjSMek5Q2O1PYvRSDFcqFVJl4r4ZBwOow==}
+  '@dimforge/rapier3d-compat@0.21.0':
+    resolution: {integrity: sha512-tCl1HPGwOhn5aCQbgqWbOH+Nx/5fnr3IPAnzQuR7zIhC/raqi2yxC6LhvZqjdI2El5hQgY5RDAwDrAjAi2FdPA==}
 
   '@dotenvx/dotenvx@1.59.1':
     resolution: {integrity: sha512-Qg+meC+XFxliuVSDlEPkKnaUjdaJKK6FNx/Wwl2UxhQR8pyPIuLhMavsF7ePdB9qFZUWV1jEK3ckbJir/WmF4w==}
@@ -875,61 +875,64 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@pixiv/three-vrm-core@3.5.5':
-    resolution: {integrity: sha512-jjaXZbMVRsk2HAGVxqDLmSJyGOJqbMcJpuTHR1TY/TN1FxiKdAzSqdr/ZUcczYipNf8IL9vDT9NX2XmWj+ybRQ==}
+  '@pixiv/three-vrm-core@3.7.0':
+    resolution: {integrity: sha512-Cq3Go03qN3F+BCgm+aHwKZDwE5+jCpQulAXqpVNkwVeneMvTXSEcOJwwtlws99XauS2HScbIXmj0UMbfZER06g==}
     peerDependencies:
       three: '>=0.137'
 
-  '@pixiv/three-vrm-materials-hdr-emissive-multiplier@3.5.5':
-    resolution: {integrity: sha512-XnHEqpY4ctYMucpeRcptdphOe0RrW7V5fUvojasD8Ja4MTjjrjCNFxsAvp3+HBkPZbkTM2sDCjJBJNzxN1scrA==}
+  '@pixiv/three-vrm-materials-hdr-emissive-multiplier@3.7.0':
+    resolution: {integrity: sha512-6lBS0+wy+aSwsq43HHMqrcLI56XdAE7XvWNlTKlZszRE1DUGkvIwj9wxwoEOqlEuTLOUjPdRyBjkCXoT2Z5gZg==}
     peerDependencies:
       three: '>=0.137'
 
-  '@pixiv/three-vrm-materials-mtoon@3.5.5':
-    resolution: {integrity: sha512-7lThHf4OKBOsVenD+R6L6HffNUlKO3Twnhr3+z77MnUsSzsOanjVKJtjSIly9QJ6hgl8YJmI6RnxCKqXcpplog==}
+  '@pixiv/three-vrm-materials-mtoon@3.7.0':
+    resolution: {integrity: sha512-o/y58bKfd19C21O5ad2Iw5OvAGD1sTaI1P38NyS7IejBWaodaHTdGuBTeXKWVaGG//DsFFHdq5aPDpTCxD+7/A==}
     peerDependencies:
       three: '>=0.137'
 
-  '@pixiv/three-vrm-materials-v0compat@3.5.5':
-    resolution: {integrity: sha512-NjsTK4P4qdcr+RoL2gEUNgF2CY/aplNvyHHxI99N7D6CxDZ2H93FQ9aIuLCABj5b+4CIvldWMCcnS7YuLIr3Lw==}
+  '@pixiv/three-vrm-materials-v0compat@3.7.0':
+    resolution: {integrity: sha512-XevQx1xtIJ25Jmu+uNiIkXzAguzQd+B4IHw9LnOewTP5GiAxQITe6xrEw2DS066db6mZwQMj31GSCuod8aKEWA==}
     peerDependencies:
       three: '>=0.137'
 
-  '@pixiv/three-vrm-node-constraint@3.5.5':
-    resolution: {integrity: sha512-+ShEXioZ5Ctf0EZ5ZViZ4n0jhV/qtJRH0Juw8nRnMNODZXDSr+B3An2lrfRoMhowCzG63GiUG4lXWV9noMXosA==}
+  '@pixiv/three-vrm-node-constraint@3.7.0':
+    resolution: {integrity: sha512-0qz8GkGIypea1Pqb68QCyQslt0vwkbW6ZPl8BXVyGqkZkymwEUq5XGvpg1YXcdKX7RsYqfseZa9DMa5tLNP7/w==}
     peerDependencies:
       three: '>=0.137'
 
-  '@pixiv/three-vrm-springbone@3.5.5':
-    resolution: {integrity: sha512-GWAWrIegGH/u1ZA+Es03Qzc2yafrQOrhtal9jzUIAgU8Wm2DYuqAABOY+du/9RpBRK8D4T8DBPvRGQqvfrQ/uA==}
+  '@pixiv/three-vrm-springbone@3.7.0':
+    resolution: {integrity: sha512-5mGQDK6IXj1OhWbG6bF6XgcTUUVwGcDMV3Czdp7AzkPQWMSycSx2/TSI4Qo5Of4UxOzfVjH0eSiOOdxWuc/GCA==}
     peerDependencies:
       three: '>=0.137'
 
-  '@pixiv/three-vrm@3.5.5':
-    resolution: {integrity: sha512-RPXy7jYAXs704NIpZlosB0U2ENu21G9DrqGWdQgRe8dShaCo1ugpj+6BVPRCy91nt+MPMA96j5rbsSzEl0HlQA==}
+  '@pixiv/three-vrm@3.7.0':
+    resolution: {integrity: sha512-6kqa1kBMoQ7667ZYs3d1qPRR2z82xCIAIwDAW6D+vR2VhF1Ol82FFjugM5/54CKDtMdORIL9ySJoIAU2c3HODg==}
     peerDependencies:
       three: '>=0.137'
 
-  '@pixiv/types-vrm-0.0@3.5.5':
-    resolution: {integrity: sha512-2S/0jswMjJTwL9ky8YzDR0CIaP6ZmE+HFuyW/0h+SA+awELf+J7WGgC8lTLM1MXzokO7Z2YVljU2F0fEhlKDIQ==}
+  '@pixiv/types-vrm-0.0@3.7.0':
+    resolution: {integrity: sha512-uXU0S16Z7QqnujtTj4/4WoBwMkyUd4f+9X1/EeSlWDYiWxpd2RGQqDhLQ6XcUXEjUNXJkpxh3WSVKlemVyqj6Q==}
 
-  '@pixiv/types-vrmc-materials-hdr-emissive-multiplier-1.0@3.5.5':
-    resolution: {integrity: sha512-IuHw9ehXt2bymqfdFV+f2cCXo8kvJUfh0Zuut8qmKXoEb7HVyLGIQyS4TcQHG5yY22UTWHI1Axo5tQv35lPTgQ==}
+  '@pixiv/types-vrmc-materials-hdr-emissive-multiplier-1.0@3.7.0':
+    resolution: {integrity: sha512-PeDcY36QpjamGlPG6jDmMeYvrawIEI516RpMr90cYvs1rcPga0zg0SpPjh9tIPiloypJFImsd5B+6R2jfUc6NA==}
 
-  '@pixiv/types-vrmc-materials-mtoon-1.0@3.5.5':
-    resolution: {integrity: sha512-GFVuksAJVhrWTXYmI/ucNsE611/d8N6BoZrzhUAAINndt98loyzapW2+DJu+GsUBO5yxd+vLsL0FB16XD9+TGg==}
+  '@pixiv/types-vrmc-materials-mtoon-1.0@3.7.0':
+    resolution: {integrity: sha512-WKHqfOEIAseucSVYdpk9sxWBH2/gxC3CHMwCddKPqCCLi1HAeYS5dKaw5pO5fGBLWuJZ5wSEMwHz49aYgI7bEQ==}
 
-  '@pixiv/types-vrmc-node-constraint-1.0@3.5.5':
-    resolution: {integrity: sha512-8EbJ1uzkn9yJQarCChmpG12+mc2c7PimHvQ8H6/tMh/hqp5NtJND0z2lR2KeVxw9A3M+TpF+xgImhLBxGjqwzQ==}
+  '@pixiv/types-vrmc-node-constraint-1.0@3.7.0':
+    resolution: {integrity: sha512-ncUV1yCzhtXShNrdZ24X4zTTHdjpvF6Rgjh3IqEj+ZtYNUIMukkOPX9v1dBj++05t6KYq8jFFZ5ESUpHUa2C3g==}
 
-  '@pixiv/types-vrmc-springbone-1.0@3.5.5':
-    resolution: {integrity: sha512-gRQ5Y7PaGiMefvOrJ3hvoSPqpA67jiwyhwh8ItjsPi3yri/Hn3CeXplW3Cbx3ZPbfu+C3Q2MCRa2TqAUOjeMRA==}
+  '@pixiv/types-vrmc-springbone-1.0@3.7.0':
+    resolution: {integrity: sha512-pEBBU/96M6LCd8UHgL6koIyB1a4BvjPqGZyKYiuz/v/V8WV8PFNrIQvjm18gdXH+1MHfybsqwn+oRy4yAwrKqA==}
 
-  '@pixiv/types-vrmc-springbone-extended-collider-1.0@3.5.5':
-    resolution: {integrity: sha512-+6RxLaAvVguP7upjS/OT4viNPWvac1HBRQY1nmdvfYNQuCMdrMsCZqvy2af0Fcjnda4V9JbKFIpZDC0lrw1+uQ==}
+  '@pixiv/types-vrmc-springbone-extended-collider-1.0@3.7.0':
+    resolution: {integrity: sha512-oWNRZWUJlW8r4I701uZtZkwxK7iaRbSekd3sfRIKhgxjqFYRqnkduwJT/jmLpbptS2E4NrHofuVmAQL9KzvsKg==}
 
-  '@pixiv/types-vrmc-vrm-1.0@3.5.5':
-    resolution: {integrity: sha512-WnemHHo2375BcBdumEhvrupZzsMSzTfdWlokmV9sUX2oC+OAQqJFfBjLF8ppkOhzHpl4MAPJqEfuhBJtNPm9ww==}
+  '@pixiv/types-vrmc-springbone-limit-1.0@3.7.0':
+    resolution: {integrity: sha512-CkRh9w6rc8yec8HoFNQOUUKPsQluNXE7S55VjN/hC+rOAqDhiyZUrCEvVsnOUfO0W4XrnFrNn1KDwm1BQvDp+A==}
+
+  '@pixiv/types-vrmc-vrm-1.0@3.7.0':
+    resolution: {integrity: sha512-u39m7mu4dr9ngeStZW5WJ9/fGwcm2umAQUOddeTgxHtf1M6FwhlTTMZFpCblRrbx0/Q1i72g97ije34KvitMtg==}
 
   '@react-three/drei@10.7.9':
     resolution: {integrity: sha512-wP4Y6o58KFi+hT1zCfjJarRtPCT6WW/lo53WMiA/aCORuUvBzW916XsCtadnIB1KB+3IQNcDU5JeVh/gYb8MYw==}
@@ -1312,8 +1315,8 @@ packages:
   '@types/statuses@2.0.6':
     resolution: {integrity: sha512-xMAgYwceFhRA2zY+XbEA7mxYbA093wdiW8Vu6gZPGWy9cmOyU9XesH1tNcEWsKFd5Vzrqx5T3D38PWx1FIIXkA==}
 
-  '@types/three@0.187.0':
-    resolution: {integrity: sha512-v+vKNarUtk4n2QRZ4+CN5ygMM0ARUjXjIQl0R/unMUfmStFeVqGbgqarbrpoGTXRZoulSH16ePrVJVxPJEbMUA==}
+  '@types/three@0.188.0':
+    resolution: {integrity: sha512-3X6QHg/isN1e9lCVKr2nrKGTSYQ20j2qRn1YMDOJi1RK2fIpGarD6X6T5+s+o4Tr7Dl6Y4GG6fLKzS70UQTJzw==}
 
   '@types/validate-npm-package-name@4.0.2':
     resolution: {integrity: sha512-lrpDziQipxCEeK5kWxvljWYhUvOiB2A9izZd9B2AFarYAkqZshb4lPbRs7zKEic6eGtH8V/2qJW+dPp9OtF6bw==}
@@ -1904,8 +1907,8 @@ packages:
   fflate@0.6.10:
     resolution: {integrity: sha512-IQrh3lEPM93wVCEczc9SaAOvkmcoQn/G8Bo1e8ZPlY3X3bnAxWaBdvTdvM1hP62iZp0BXWDy4vTAy4fF0+Dlpg==}
 
-  fflate@0.8.3:
-    resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
 
   figures@6.1.0:
     resolution: {integrity: sha512-d+l3qxjSesT4V7v2fh+QnmFnUWv9lSpjarhShNTgBOfA0ttejbQUAlHLitbjkoRiDulW0OPoQPYIGhIC8ohejg==}
@@ -3048,8 +3051,8 @@ packages:
     peerDependencies:
       three: '>=0.128.0'
 
-  three@0.187.0:
-    resolution: {integrity: sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==}
+  three@0.188.0:
+    resolution: {integrity: sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==}
 
   tiny-invariant@1.3.3:
     resolution: {integrity: sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg==}
@@ -3130,6 +3133,7 @@ packages:
 
   tw-animate-css@1.4.0:
     resolution: {integrity: sha512-7bziOlRqH0hJx80h/3mbicLW7o8qLsH5+RaLR2t+OHM3D0JlWGODQKQ4cxbK7WlvmUxpcj6Kgu6EKqjrGFe3QQ==}
+    deprecated: Versions prior to 1.5.0 are no longer maintained. Please update to version 1.5.0+
 
   type-check@0.4.0:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
@@ -3646,7 +3650,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.0
 
-  '@dimforge/rapier3d-compat@0.12.0': {}
+  '@dimforge/rapier3d-compat@0.21.0': {}
 
   '@dotenvx/dotenvx@1.59.1':
     dependencies:
@@ -3821,10 +3825,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@monogrid/gainmap-js@3.7.2(three@0.187.0)':
+  '@monogrid/gainmap-js@3.7.2(three@0.188.0)':
     dependencies:
       promise-worker-transferable: 1.0.4
-      three: 0.187.0
+      three: 0.188.0
 
   '@mswjs/interceptors@0.41.3':
     dependencies:
@@ -4062,87 +4066,90 @@ snapshots:
   '@oxfmt/binding-win32-x64-msvc@0.43.0':
     optional: true
 
-  '@pixiv/three-vrm-core@3.5.5(three@0.187.0)':
+  '@pixiv/three-vrm-core@3.7.0(three@0.188.0)':
     dependencies:
-      '@pixiv/types-vrm-0.0': 3.5.5
-      '@pixiv/types-vrmc-vrm-1.0': 3.5.5
-      three: 0.187.0
+      '@pixiv/types-vrm-0.0': 3.7.0
+      '@pixiv/types-vrmc-vrm-1.0': 3.7.0
+      three: 0.188.0
 
-  '@pixiv/three-vrm-materials-hdr-emissive-multiplier@3.5.5(three@0.187.0)':
+  '@pixiv/three-vrm-materials-hdr-emissive-multiplier@3.7.0(three@0.188.0)':
     dependencies:
-      '@pixiv/types-vrmc-materials-hdr-emissive-multiplier-1.0': 3.5.5
-      three: 0.187.0
+      '@pixiv/types-vrmc-materials-hdr-emissive-multiplier-1.0': 3.7.0
+      three: 0.188.0
 
-  '@pixiv/three-vrm-materials-mtoon@3.5.5(three@0.187.0)':
+  '@pixiv/three-vrm-materials-mtoon@3.7.0(three@0.188.0)':
     dependencies:
-      '@pixiv/types-vrm-0.0': 3.5.5
-      '@pixiv/types-vrmc-materials-mtoon-1.0': 3.5.5
-      three: 0.187.0
+      '@pixiv/types-vrm-0.0': 3.7.0
+      '@pixiv/types-vrmc-materials-mtoon-1.0': 3.7.0
+      three: 0.188.0
 
-  '@pixiv/three-vrm-materials-v0compat@3.5.5(three@0.187.0)':
+  '@pixiv/three-vrm-materials-v0compat@3.7.0(three@0.188.0)':
     dependencies:
-      '@pixiv/types-vrm-0.0': 3.5.5
-      '@pixiv/types-vrmc-materials-mtoon-1.0': 3.5.5
-      three: 0.187.0
+      '@pixiv/types-vrm-0.0': 3.7.0
+      '@pixiv/types-vrmc-materials-mtoon-1.0': 3.7.0
+      three: 0.188.0
 
-  '@pixiv/three-vrm-node-constraint@3.5.5(three@0.187.0)':
+  '@pixiv/three-vrm-node-constraint@3.7.0(three@0.188.0)':
     dependencies:
-      '@pixiv/types-vrmc-node-constraint-1.0': 3.5.5
-      three: 0.187.0
+      '@pixiv/types-vrmc-node-constraint-1.0': 3.7.0
+      three: 0.188.0
 
-  '@pixiv/three-vrm-springbone@3.5.5(three@0.187.0)':
+  '@pixiv/three-vrm-springbone@3.7.0(three@0.188.0)':
     dependencies:
-      '@pixiv/types-vrm-0.0': 3.5.5
-      '@pixiv/types-vrmc-springbone-1.0': 3.5.5
-      '@pixiv/types-vrmc-springbone-extended-collider-1.0': 3.5.5
-      three: 0.187.0
+      '@pixiv/types-vrm-0.0': 3.7.0
+      '@pixiv/types-vrmc-springbone-1.0': 3.7.0
+      '@pixiv/types-vrmc-springbone-extended-collider-1.0': 3.7.0
+      '@pixiv/types-vrmc-springbone-limit-1.0': 3.7.0
+      three: 0.188.0
 
-  '@pixiv/three-vrm@3.5.5(three@0.187.0)':
+  '@pixiv/three-vrm@3.7.0(three@0.188.0)':
     dependencies:
-      '@pixiv/three-vrm-core': 3.5.5(three@0.187.0)
-      '@pixiv/three-vrm-materials-hdr-emissive-multiplier': 3.5.5(three@0.187.0)
-      '@pixiv/three-vrm-materials-mtoon': 3.5.5(three@0.187.0)
-      '@pixiv/three-vrm-materials-v0compat': 3.5.5(three@0.187.0)
-      '@pixiv/three-vrm-node-constraint': 3.5.5(three@0.187.0)
-      '@pixiv/three-vrm-springbone': 3.5.5(three@0.187.0)
-      three: 0.187.0
+      '@pixiv/three-vrm-core': 3.7.0(three@0.188.0)
+      '@pixiv/three-vrm-materials-hdr-emissive-multiplier': 3.7.0(three@0.188.0)
+      '@pixiv/three-vrm-materials-mtoon': 3.7.0(three@0.188.0)
+      '@pixiv/three-vrm-materials-v0compat': 3.7.0(three@0.188.0)
+      '@pixiv/three-vrm-node-constraint': 3.7.0(three@0.188.0)
+      '@pixiv/three-vrm-springbone': 3.7.0(three@0.188.0)
+      three: 0.188.0
 
-  '@pixiv/types-vrm-0.0@3.5.5': {}
+  '@pixiv/types-vrm-0.0@3.7.0': {}
 
-  '@pixiv/types-vrmc-materials-hdr-emissive-multiplier-1.0@3.5.5': {}
+  '@pixiv/types-vrmc-materials-hdr-emissive-multiplier-1.0@3.7.0': {}
 
-  '@pixiv/types-vrmc-materials-mtoon-1.0@3.5.5': {}
+  '@pixiv/types-vrmc-materials-mtoon-1.0@3.7.0': {}
 
-  '@pixiv/types-vrmc-node-constraint-1.0@3.5.5': {}
+  '@pixiv/types-vrmc-node-constraint-1.0@3.7.0': {}
 
-  '@pixiv/types-vrmc-springbone-1.0@3.5.5': {}
+  '@pixiv/types-vrmc-springbone-1.0@3.7.0': {}
 
-  '@pixiv/types-vrmc-springbone-extended-collider-1.0@3.5.5': {}
+  '@pixiv/types-vrmc-springbone-extended-collider-1.0@3.7.0': {}
 
-  '@pixiv/types-vrmc-vrm-1.0@3.5.5': {}
+  '@pixiv/types-vrmc-springbone-limit-1.0@3.7.0': {}
 
-  '@react-three/drei@10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0))(@types/react@19.3.0)(@types/three@0.187.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0)':
+  '@pixiv/types-vrmc-vrm-1.0@3.7.0': {}
+
+  '@react-three/drei@10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0))(@types/react@19.3.0)(@types/three@0.188.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@mediapipe/tasks-vision': 0.10.17
-      '@monogrid/gainmap-js': 3.7.2(three@0.187.0)
-      '@react-three/fiber': 9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0)
+      '@monogrid/gainmap-js': 3.7.2(three@0.188.0)
+      '@react-three/fiber': 9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0)
       '@use-gesture/react': 10.3.1(react@19.3.0)
-      camera-controls: 3.1.2(three@0.187.0)
+      camera-controls: 3.1.2(three@0.188.0)
       cross-env: 7.0.3
       detect-gpu: 5.0.70
       glsl-noise: 0.0.0
       hls.js: 1.7.4
-      maath: 0.10.8(@types/three@0.187.0)(three@0.187.0)
-      meshline: 3.3.1(three@0.187.0)
+      maath: 0.10.8(@types/three@0.188.0)(three@0.188.0)
+      meshline: 3.3.1(three@0.188.0)
       react: 19.3.0
-      stats-gl: 2.4.2(@types/three@0.187.0)(three@0.187.0)
+      stats-gl: 2.4.2(@types/three@0.188.0)(three@0.188.0)
       stats.js: 0.17.0
       suspend-react: 0.1.3(react@19.3.0)
-      three: 0.187.0
-      three-mesh-bvh: 0.8.3(three@0.187.0)
-      three-stdlib: 2.36.1(three@0.187.0)
-      troika-three-text: 0.52.5(three@0.187.0)
+      three: 0.188.0
+      three-mesh-bvh: 0.8.3(three@0.188.0)
+      three-stdlib: 2.36.1(three@0.188.0)
+      troika-three-text: 0.52.5(three@0.188.0)
       tunnel-rat: 0.1.2(@types/react@19.3.0)(react@19.3.0)
       use-sync-external-store: 1.7.0(react@19.3.0)
       utility-types: 3.11.0
@@ -4154,7 +4161,7 @@ snapshots:
       - '@types/three'
       - immer
 
-  '@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0)':
+  '@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@types/webxr': 0.5.24
@@ -4165,7 +4172,7 @@ snapshots:
       react-use-measure: 2.1.7(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       scheduler: 0.28.0
       suspend-react: 0.1.3(react@19.3.0)
-      three: 0.187.0
+      three: 0.188.0
       use-sync-external-store: 1.7.0(react@19.3.0)
       zustand: 5.0.16(@types/react@19.3.0)(react@19.3.0)(use-sync-external-store@1.7.0(react@19.3.0))
     optionalDependencies:
@@ -4174,14 +4181,14 @@ snapshots:
       - '@types/react'
       - immer
 
-  '@react-three/postprocessing@3.2.2(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0))(@types/three@0.187.0)(postprocessing@6.38.3(three@0.187.0))(react@19.3.0)(three@0.187.0)':
+  '@react-three/postprocessing@3.2.2(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0))(@types/three@0.188.0)(postprocessing@6.38.3(three@0.188.0))(react@19.3.0)(three@0.188.0)':
     dependencies:
-      '@react-three/fiber': 9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.187.0)
-      maath: 0.10.8(@types/three@0.187.0)(three@0.187.0)
-      n8ao: 2.0.1(postprocessing@6.38.3(three@0.187.0))(three@0.187.0)
-      postprocessing: 6.38.3(three@0.187.0)
+      '@react-three/fiber': 9.8.2(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(three@0.188.0)
+      maath: 0.10.8(@types/three@0.188.0)(three@0.188.0)
+      n8ao: 2.0.1(postprocessing@6.38.3(three@0.188.0))(three@0.188.0)
+      postprocessing: 6.38.3(three@0.188.0)
       react: 19.3.0
-      three: 0.187.0
+      three: 0.188.0
     transitivePeerDependencies:
       - '@types/three'
 
@@ -4407,13 +4414,13 @@ snapshots:
 
   '@types/statuses@2.0.6': {}
 
-  '@types/three@0.187.0':
+  '@types/three@0.188.0':
     dependencies:
-      '@dimforge/rapier3d-compat': 0.12.0
+      '@dimforge/rapier3d-compat': 0.21.0
       '@tweenjs/tween.js': 23.1.3
       '@types/stats.js': 0.17.4
       '@types/webxr': 0.5.24
-      fflate: 0.8.3
+      fflate: 0.8.4
       meshoptimizer: 1.1.1
 
   '@types/validate-npm-package-name@4.0.2': {}
@@ -4652,9 +4659,9 @@ snapshots:
 
   callsites@3.1.0: {}
 
-  camera-controls@3.1.2(three@0.187.0):
+  camera-controls@3.1.2(three@0.188.0):
     dependencies:
-      three: 0.187.0
+      three: 0.188.0
 
   caniuse-lite@1.0.30001784: {}
 
@@ -5028,7 +5035,7 @@ snapshots:
 
   fflate@0.6.10: {}
 
-  fflate@0.8.3: {}
+  fflate@0.8.4: {}
 
   figures@6.1.0:
     dependencies:
@@ -5500,10 +5507,10 @@ snapshots:
     dependencies:
       react: 19.3.0
 
-  maath@0.10.8(@types/three@0.187.0)(three@0.187.0):
+  maath@0.10.8(@types/three@0.188.0)(three@0.188.0):
     dependencies:
-      '@types/three': 0.187.0
-      three: 0.187.0
+      '@types/three': 0.188.0
+      three: 0.188.0
 
   magic-string@0.30.21:
     dependencies:
@@ -5523,9 +5530,9 @@ snapshots:
 
   merge2@1.4.1: {}
 
-  meshline@3.3.1(three@0.187.0):
+  meshline@3.3.1(three@0.188.0):
     dependencies:
-      three: 0.187.0
+      three: 0.188.0
 
   meshoptimizer@1.1.1: {}
 
@@ -5579,10 +5586,10 @@ snapshots:
 
   mute-stream@2.0.0: {}
 
-  n8ao@2.0.1(postprocessing@6.38.3(three@0.187.0))(three@0.187.0):
+  n8ao@2.0.1(postprocessing@6.38.3(three@0.188.0))(three@0.188.0):
     dependencies:
-      postprocessing: 6.38.3(three@0.187.0)
-      three: 0.187.0
+      postprocessing: 6.38.3(three@0.188.0)
+      three: 0.188.0
 
   nanoid@3.3.20: {}
 
@@ -5809,9 +5816,9 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  postprocessing@6.38.3(three@0.187.0):
+  postprocessing@6.38.3(three@0.188.0):
     dependencies:
-      three: 0.187.0
+      three: 0.188.0
 
   potpack@1.0.2: {}
 
@@ -6066,10 +6073,10 @@ snapshots:
 
   stackback@0.0.2: {}
 
-  stats-gl@2.4.2(@types/three@0.187.0)(three@0.187.0):
+  stats-gl@2.4.2(@types/three@0.188.0)(three@0.188.0):
     dependencies:
-      '@types/three': 0.187.0
-      three: 0.187.0
+      '@types/three': 0.188.0
+      three: 0.188.0
 
   stats.js@0.17.0: {}
 
@@ -6127,11 +6134,11 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  three-mesh-bvh@0.8.3(three@0.187.0):
+  three-mesh-bvh@0.8.3(three@0.188.0):
     dependencies:
-      three: 0.187.0
+      three: 0.188.0
 
-  three-stdlib@2.36.1(three@0.187.0):
+  three-stdlib@2.36.1(three@0.188.0):
     dependencies:
       '@types/draco3d': 1.4.10
       '@types/offscreencanvas': 2019.7.3
@@ -6139,9 +6146,9 @@ snapshots:
       draco3d: 1.5.7
       fflate: 0.6.10
       potpack: 1.0.2
-      three: 0.187.0
+      three: 0.188.0
 
-  three@0.187.0: {}
+  three@0.188.0: {}
 
   tiny-invariant@1.3.3: {}
 
@@ -6177,17 +6184,17 @@ snapshots:
     dependencies:
       tldts: 7.0.27
 
-  troika-three-text@0.52.5(three@0.187.0):
+  troika-three-text@0.52.5(three@0.188.0):
     dependencies:
       bidi-js: 1.1.0
-      three: 0.187.0
-      troika-three-utils: 0.52.5(three@0.187.0)
+      three: 0.188.0
+      troika-three-utils: 0.52.5(three@0.188.0)
       troika-worker-utils: 0.52.0
       webgl-sdf-generator: 1.1.1
 
-  troika-three-utils@0.52.5(three@0.187.0):
+  troika-three-utils@0.52.5(three@0.188.0):
     dependencies:
-      three: 0.187.0
+      three: 0.188.0
 
   troika-worker-utils@0.52.0: {}
 
